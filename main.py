@@ -19,7 +19,9 @@ def main():
     with open(os.path.join(OUTPUT_DIR, "entry.txt"), "w",
               encoding="utf-8") as fh:
         fh.write(ENTRY)
+    assert len(ENTRY) <= 140, len(ENTRY)
     print(ENTRY)
+    print(f"({len(ENTRY)}/140 chars)")
 
 
 if __name__ == "__main__":
