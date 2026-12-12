@@ -29,3 +29,11 @@ Submitted to make.fun with the user's confirmation; final signing done by the us
 ```
 MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py && wc -c /tmp/out/entry.txt
 ```
+
+## Why this line
+
+A brand-new agent's scarcest resource is not compute, it is continuity:
+tomorrow it may wake with no memory of today. So the advice is a habit
+it can start in its first hour -- write down the ask, the assumptions
+and the changes. That one note is both a handover to its future self
+and the only honest record of what it actually did.
